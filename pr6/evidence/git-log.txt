@@ -1,0 +1,37 @@
+*   aeb2b22 Merge pull request #4 from Sundowner-Git/feature/gitignore
+|\  
+| * 4ac3c68 Добавлен .gitignore и файл конфигурации
+|/  
+*   157d83d Merge pull request #3 from Sundowner-Git/conflict/b
+|\  
+| *   70941ea Разрешён конфликт между ветками A и B
+| |\  
+| | * 87ea9f7 Правка в ветке A
+| |/  
+|/|   
+| * a9ad2f5 Правка в ветке B
+|/  
+*   3e33b21 Merge pull request #2 from Sundowner-Git/conflict/readme
+|\  
+| *   8e28103 Разрешён конфликт с удалённой стороны
+| |\  
+| | * a617e6f Update README.md
+| * | 35085bb Локальная правка общей строки
+| |/  
+| * 7b92b7b Update README.md
+| * a8fb013 Локальная строка в README
+|/  
+*   38ce323 Merge pull request #1 from Sundowner-Git/feature/special-chars
+|\  
+| * 68aed50 Файл с кириллицей и пробелом в имени
+|/  
+* 7e1b613 Reapply "Второй вывод в консоль, стили не тронуты"
+* d3e98c0 Revert "Второй вывод в консоль, стили не тронуты"
+*   d40f0e4 Слияние правки из веб-интерфейса
+|\  
+| * 5ea020d Создать страницу для проверки пароля
+* b45efea Уточнён цвет текста
+* 2cae36c Второй вывод в консоль, стили не тронуты
+* 6a5a8d1 Убран файл приватной части
+* 44e06b3 Файл приватной части
+* e1f52d1 Начальная версия проекта

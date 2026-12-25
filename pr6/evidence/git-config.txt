@@ -1,0 +1,3 @@
+user.name=Сарпов Н. И.
+user.email=288938771+Sundowner-Git@users.noreply.github.com
+init.defaultbranch=main
