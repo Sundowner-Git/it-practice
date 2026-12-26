@@ -1,0 +1,20 @@
+● pyweb.service - Python web app (gunicorn)
+     Loaded: loaded (/etc/systemd/system/pyweb.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-12-26 16:22:09 UTC; 3min 30s ago
+ Invocation: 10ace6de04384b2ebd3c3f00d5011a57
+   Main PID: 11554 (gunicorn)
+      Tasks: 3 (limit: 1824)
+     Memory: 57.9M (max: 256M, available: 198M, peak: 58.4M)
+        CPU: 1.288s
+     CGroup: /system.slice/pyweb.service
+             ├─11554 /opt/pyweb/venv/bin/python3 /opt/pyweb/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+             ├─11559 /opt/pyweb/venv/bin/python3 /opt/pyweb/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+             └─11560 /opt/pyweb/venv/bin/python3 /opt/pyweb/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+
+Dec 26 16:22:09 srv1 systemd[1]: Started pyweb.service - Python web app (gunicorn).
+Dec 26 16:22:10 srv1 gunicorn[11554]: [2026-12-26 16:22:10 +0000] [11554] [INFO] Starting gunicorn 27.0.1
+Dec 26 16:22:10 srv1 gunicorn[11554]: [2026-12-26 16:22:10 +0000] [11554] [INFO] Listening at: http://127.0.0.1:8000 (11554)
+Dec 26 16:22:10 srv1 gunicorn[11554]: [2026-12-26 16:22:10 +0000] [11554] [INFO] Using worker: sync
+Dec 26 16:22:10 srv1 gunicorn[11559]: [2026-12-26 16:22:10 +0000] [11559] [INFO] Booting worker with pid: 11559
+Dec 26 16:22:10 srv1 gunicorn[11560]: [2026-12-26 16:22:10 +0000] [11560] [INFO] Booting worker with pid: 11560
+Dec 26 16:22:10 srv1 gunicorn[11554]: [2026-12-26 16:22:10 +0000] [11554] [ERROR] Control server error: [Errno 13] Permission denied: '/opt/pyweb/.gunicorn'
